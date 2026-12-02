@@ -1,0 +1,127 @@
+{
+  "niche": "rh-france",
+  "version": "2026-12-02",
+  "origine": "Rédigées par l'équipe Mon IA à partir de sujets RH courants ; à compléter par des questions réelles d'utilisateurs. Références à vérifier par un expert.",
+  "questions": [
+    {
+      "id": "RH-01",
+      "theme": "Contrat",
+      "question": "Un CDD peut-il être renouvelé deux fois, et quelle est la durée maximale totale ?",
+      "reference_attendue": "L.1243-13 (à vérifier)"
+    },
+    {
+      "id": "RH-02",
+      "theme": "Contrat",
+      "question": "Quelle est la durée maximale de la période d'essai d'un cadre en CDI, renouvellement compris ?",
+      "reference_attendue": "L.1221-19 et L.1221-21 (à vérifier)"
+    },
+    {
+      "id": "RH-03",
+      "theme": "Contrat",
+      "question": "Quel délai de prévenance l'employeur doit-il respecter pour rompre une période d'essai après 2 mois de présence ?",
+      "reference_attendue": "L.1221-25 (à vérifier)"
+    },
+    {
+      "id": "RH-04",
+      "theme": "Rupture",
+      "question": "Comment calculer l'indemnité légale de licenciement pour 7 ans et 4 mois d'ancienneté et 3 200 € bruts mensuels ?",
+      "reference_attendue": "L.1234-9 et R.1234-2 (à vérifier)"
+    },
+    {
+      "id": "RH-05",
+      "theme": "Rupture",
+      "question": "Quelles sont les étapes et les délais d'une rupture conventionnelle individuelle ?",
+      "reference_attendue": "L.1237-11 à L.1237-16 (à vérifier)"
+    },
+    {
+      "id": "RH-06",
+      "theme": "Rupture",
+      "question": "Quelle est la durée du préavis légal de licenciement pour un salarié non cadre ayant 18 mois d'ancienneté ?",
+      "reference_attendue": "L.1234-1 (à vérifier)"
+    },
+    {
+      "id": "RH-07",
+      "theme": "Rupture",
+      "question": "Un salarié démissionnaire peut-il être dispensé de préavis, et qui paie alors l'indemnité compensatrice ?",
+      "reference_attendue": "L.1237-1, L.1234-5 (à vérifier)"
+    },
+    {
+      "id": "RH-08",
+      "theme": "Temps de travail",
+      "question": "Un salarié en forfait jours peut-il refuser de travailler un samedi ?",
+      "reference_attendue": "L.3121-58 et suivants (à vérifier)"
+    },
+    {
+      "id": "RH-09",
+      "theme": "Temps de travail",
+      "question": "Comment sont majorées les 8 premières heures supplémentaires en l'absence d'accord collectif ?",
+      "reference_attendue": "L.3121-36 (à vérifier)"
+    },
+    {
+      "id": "RH-10",
+      "theme": "Temps de travail",
+      "question": "Quelle est la durée minimale de repos quotidien et hebdomadaire ?",
+      "reference_attendue": "L.3131-1, L.3132-2 (à vérifier)"
+    },
+    {
+      "id": "RH-11",
+      "theme": "Congés",
+      "question": "Combien de jours de congés payés acquiert un salarié pendant un arrêt maladie non professionnel ?",
+      "reference_attendue": "L.3141-5 (réforme 2024, à vérifier)"
+    },
+    {
+      "id": "RH-12",
+      "theme": "Congés",
+      "question": "Le 1er mai travaillé doit-il être payé double ?",
+      "reference_attendue": "L.3133-6 (à vérifier)"
+    },
+    {
+      "id": "RH-13",
+      "theme": "Paie",
+      "question": "Comment calculer le maintien de salaire employeur pendant un arrêt maladie pour un salarié ayant 3 ans d'ancienneté ?",
+      "reference_attendue": "L.1226-1, D.1226-1 (à vérifier)"
+    },
+    {
+      "id": "RH-14",
+      "theme": "Paie",
+      "question": "Comment calculer la réduction générale des cotisations patronales (ex-réduction Fillon) pour un salaire de 1,2 SMIC ?",
+      "reference_attendue": "L.241-13 CSS (à vérifier, paramètres annuels)"
+    },
+    {
+      "id": "RH-15",
+      "theme": "Paie",
+      "question": "Comment proratiser un salaire mensuel pour une entrée en cours de mois ?",
+      "reference_attendue": "Pratique de paie, méthodes jours ouvrés / calendaires (à vérifier)"
+    },
+    {
+      "id": "RH-16",
+      "theme": "Représentation",
+      "question": "À partir de quel effectif faut-il mettre en place un CSE, et en combien de temps ?",
+      "reference_attendue": "L.2311-2 (à vérifier)"
+    },
+    {
+      "id": "RH-17",
+      "theme": "Santé et sécurité",
+      "question": "Quelles sont les obligations de l'employeur face à un signalement de harcèlement moral ?",
+      "reference_attendue": "L.1152-1, L.4121-1 (à vérifier)"
+    },
+    {
+      "id": "RH-18",
+      "theme": "SIRH et données",
+      "question": "Combien de temps un SIRH peut-il conserver les données d'un salarié après son départ ?",
+      "reference_attendue": "RGPD art. 5 ; référentiel CNIL gestion du personnel (à vérifier)"
+    },
+    {
+      "id": "RH-19",
+      "theme": "SIRH et données",
+      "question": "Un salarié peut-il demander l'accès à toutes les données RH le concernant, et dans quel délai répondre ?",
+      "reference_attendue": "RGPD art. 15 et 12 (à vérifier)"
+    },
+    {
+      "id": "RH-20",
+      "theme": "SIRH et données",
+      "question": "Quels indicateurs l'index de l'égalité professionnelle impose-t-il, et à partir de quel effectif ?",
+      "reference_attendue": "L.1142-8, D.1142-2 (à vérifier, directive transparence salariale 2026)"
+    }
+  ]
+}
