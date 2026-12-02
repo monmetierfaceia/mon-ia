@@ -20,3 +20,13 @@ appartiennent à une autre application : ne jamais les modifier.
 
 Supabase (Postgres, Auth, Storage, Edge Functions, pgvector) · site statique (Vercel ou Cloudflare Pages) ·
 exécution des assistants côté serveur uniquement.
+
+## Prototype
+
+`prototype/assistant-rh.html` : assistant RH France publié comme artefact Claude
+(https://claude.ai/artifact/MX2qg9whV4d7LonodhNyNp). Les réponses passent par le compte Claude du visiteur
+(capacité `sample`), donc aucun coût d'API pour nous. Mode « Comparer » = banc d'essai côte à côte
+avec une IA généraliste. Les utilisations sont comptées dans la base de l'artefact (`usages/<id visiteur>`),
+avec au plus 1 utilisation qualifiée par visiteur et par tranche de 30 minutes.
+Limite connue : dans ce prototype, les instructions de l'assistant sont visibles dans le code de la page.
+La version produit les exécutera côté serveur (Supabase Edge Function).
